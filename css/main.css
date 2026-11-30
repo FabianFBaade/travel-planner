@@ -36,6 +36,7 @@ body {
 a {
     text-decoration: none;
     color: inherit;
+    cursor: pointer;
 }
 
 label {
@@ -76,10 +77,6 @@ header nav {
     padding: 0 5.6rem;
 }
 
-main {
-    width: 100%;
-}
-
 .logo {
     font-size: 2.8rem;
 }
@@ -106,6 +103,12 @@ main {
     filter: brightness(90%);
 }
 
+/* main */
+
+main {
+    width: 100%;
+}
+
 /* hero */
 
 .hero {
@@ -122,10 +125,10 @@ main {
         to right,
         rgba(9, 43, 49, 0.40),
         rgba(255, 221, 169, 0.05)
-    ), url(/assets/images/japan-pagoda-city-panorama.jpg);
+    ), url(/assets/images/mt-fuji-japan.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: center 90%;
+    background-position: center;
     background-attachment: fixed;
     border-radius: 1.4rem;
 
@@ -179,7 +182,7 @@ main {
 
 /* travel filters */
 
-.travel-filters-1 {
+.filter-box {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -197,7 +200,7 @@ main {
     box-shadow: var(--shadow);
     border-radius: 1.4rem;
 }
-.travel-filters-1 > div {
+.filter-box > div {
     display: flex;
     flex: 1;
 }
@@ -272,6 +275,7 @@ main {
 
     border-radius: 0.8rem;
     background-color: var(--color-heading);
+    box-shadow: var(--shadow-under);
     transition: filter 0.15s;
 
     color: var(--color-white);
@@ -280,6 +284,7 @@ main {
 #search-filter-button:hover {
     filter: brightness(90%);
 }
+
 #when-dropdown {
     display: none;
 }
@@ -397,6 +402,8 @@ main {
     margin: 0.8rem;
 }
 .explination-head h4 {
+    padding-top: 2rem;
+
     color: var(--color-accent2);
     font-size: 0.9rem;
 }

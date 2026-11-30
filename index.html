@@ -6,7 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="/css/main.css">
         <title>Travel Finder</title>
-        <script src="/js/main.js" defer></script>
+        <script type="module" src="/js/main.js" defer></script>
         <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
     </head>
@@ -40,68 +40,76 @@
                 >
             </section>
 
-            <div class="travel-filters-1">
+            <form action="/pages/search/results.html" method="get">
 
-                <div class="dropdown">
-                    <button type="button" id="when-button">
-                        <img src="/assets/Icons/calendar.svg" alt="calendar">
-                        When:
-                        <span id="when-choice"></span>
-                    </button>
+                <div class="filter-box">
 
-                    <div class="dropdown-menu" id="when-dropdown">
-                        <button type="button">Spring</button>
-                        <button type="button">Summer</button>
-                        <button type="button">Autumn</button>
-                        <button type="button">Winter</button>
+                    <div class="dropdown">
+                        <button type="button" id="when-button">
+                            <img src="/assets/Icons/calendar.svg" alt="calendar">
+                            When:
+                            <span id="when-choice"></span>
+                        </button>
 
-                    </div>
-                </div>
+                        <div class="dropdown-menu" id="when-dropdown">
+                            <button type="button">Spring</button>
+                            <button type="button">Summer</button>
+                            <button type="button">Autumn</button>
+                            <button type="button">Winter</button>
 
-                <div class="dropdown">
-                    <button type="button" id="continent-button">
-                        <img src="/assets/Icons/map.svg" alt="map">
-                        Continent:
-                        <span id="continent-choice"></span>
-                    </button>
-
-                    <div class="dropdown-menu" id="continent-dropdown">
-                        <button type="button">Anywhere</button>
-                        <button type="button">Europe</button>
-                        <button type="button">Asia</button>
-                        <button type="button">Africa</button>
-                        <button type="button">North America</button>
-                        <button type="button">South America</button>
-                        <button type="button">Oceania</button>
-
+                        </div>
                     </div>
 
-                </div>
+                    <div class="dropdown">
+                        <button type="button" id="continent-button">
+                            <img src="/assets/Icons/map.svg" alt="map">
+                            Continent:
+                            <span id="continent-choice"></span>
+                        </button>
 
-                <div class="dropdown">
-                    <button type="button" id="budget-button">
-                        <img src="/assets/Icons/wallet.svg" alt="wallet">
-                        Budget:
-                        <span id="budget-choice"></span>
-                    </button>
+                        <div class="dropdown-menu" id="continent-dropdown">
+                            <button type="button">Anywhere</button>
+                            <button type="button">Europe</button>
+                            <button type="button">Asia</button>
+                            <button type="button">Africa</button>
+                            <button type="button">North America</button>
+                            <button type="button">South America</button>
+                            <button type="button">Oceania</button>
 
-                    <div class="dropdown-menu" id="budget-dropdown">
-                        <button type="button">Any budget</button>
-                        <button type="button">Under 5,000 NOK</button>
-                        <button type="button">5,000 - 10,000 NOK</button>
-                        <button type="button">10,000 - 20,000 NOK</button>
-                        <button type="button">20,000 - 30,000 NOK</button>
-                        <button type="button">30,000+ NOK</button>
+                        </div>
 
                     </div>
 
+                    <div class="dropdown">
+                        <button type="button" id="budget-button">
+                            <img src="/assets/Icons/wallet.svg" alt="wallet">
+                            Budget:
+                            <span id="budget-choice"></span>
+                        </button>
+
+                        <div class="dropdown-menu" id="budget-dropdown">
+                            <button type="button">Any budget</button>
+                            <button type="button">Under 5,000 NOK</button>
+                            <button type="button">5,000 - 10,000 NOK</button>
+                            <button type="button">10,000 - 20,000 NOK</button>
+                            <button type="button">20,000 - 30,000 NOK</button>
+                            <button type="button">30,000+ NOK</button>
+
+                        </div>
+
+                    </div>
+
+                    <input type="hidden" name="when" id="when-value">
+                    <input type="hidden" name="continent" id="region-value">
+                    <input type="hidden" name="budget" id="budget-value">
+
+                    <button id="search-filter-button" type="submit">
+                        Search Your Destination
+                    </button>
+
                 </div>
 
-                <button id="search-filter-button" type="button">
-                    Search Your Destination
-                </button>
-
-            </div>
+            </form>
 
             <section class="recommendation-page">
 
@@ -181,7 +189,7 @@
             <section class="explination-page">
 
                 <div class="explination-head">
-                    <h4>You Journy Starts Here</h4>
+                    <h4>Your Journy Starts Here</h4>
                     <h2>Finding Your Place Is Simple</h2>
                     <h5>3 Steps</h5>
 
@@ -196,7 +204,7 @@
                         </div>
 
                         <div class="explination-description">
-                            <h4>Personolize</h4>
+                            <h4>Personalize</h4>
                             <p>Choose your season, continent and budget.</p>
                         </div>
 
@@ -255,7 +263,7 @@
         </main>
 
         <footer class="site-footer">
-            <a href="/pages/credits.html">Photo credits</a>
+            <a href="/pages/credits/credits.html">Photo credits</a>
         </footer>
 
     </body>
